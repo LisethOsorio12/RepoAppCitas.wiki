@@ -12,4 +12,4 @@ La aplicación permitirá a los pacientes consultar la disponibilidad de los pro
 |---|---|---|
 |Wilson Steven Colmenares Franco|Wcolmenaresf@ucentral.edu.co|Desarrollador|
 |Liseth Katherine Osorio Parra|Losoriop@ucentral.edu.co|Desarrollador|
-|Jenny Teresa Pescador Bañol|jpescadorb@ucentral.edu.co|Desarrollador|
+|Jenny Teresa Pescador Bañol|Jpescadorb@ucentral.edu.co|Desarrollador|
