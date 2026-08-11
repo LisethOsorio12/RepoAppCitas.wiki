@@ -1,4 +1,4 @@
-## MediAgenda - Sistema de Agendamiento de Citas Médicas
+### MediAgenda - Sistema de Agendamiento de Citas Médicas
 ---
 
 ## Descripción del producto
