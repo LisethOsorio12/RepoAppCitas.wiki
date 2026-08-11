@@ -1,4 +1,4 @@
-# Sistema de Agendamiento de Citas Médicas
+## Sistema de Agendamiento de Citas Médicas
 ---
 
 ## Descripción del proyecto
