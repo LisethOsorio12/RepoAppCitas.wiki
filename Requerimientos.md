@@ -1,5 +1,3 @@
-# Requerimientos
-
 | Código | Descripción | Rol | Usuario Funcional |
 |---|---|---|---|
 | RQ-01 | El sistema permitirá al paciente o profesional de la salud crear una cuenta mediante el ingreso de sus datos personales, información de contacto, correo electrónico, contraseña y tipo de usuario. Antes de registrar la cuenta, el sistema deberá verificar que los campos obligatorios se encuentren completos, que el correo electrónico y número de documento no estén asociados previamente a otra cuenta y que la contraseña cumpla con las condiciones de seguridad establecidas. Una vez validada la información, el sistema almacenará los datos del usuario, asignará el rol correspondiente y mostrará un mensaje indicando que el registro fue realizado correctamente. | @Grupo1 | Paciente / Profesional de la salud |
