@@ -1,14 +1,13 @@
 ## Product Backlog Priorizado
 
-| Código | HU | PHU* | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 | Responsable |
-|---|---|---|:---:|:---:|:---:|:---:|---|
-| [HU001](HU001) | Registro de usuario | M | X |  |  |  | Jenny Pescador |
-| [HU002](HU002) | Inicio de sesión | S | X |  |  |  | Jenny Pescador |
-| [HU005](HU005) | Consulta de profesionales | M | X |  |  |  | Liseth Osorio |
-| [HU006](HU006) | Consulta de especialidades médicas | S | X |  |  |  | Liseth Osorio |
-| [HU007](HU007) | Consulta de horarios disponibles | M |  | X |  |  | Liseth Osorio |
-| [HU008](HU008) | Agendamiento de cita médica | L |  | X |  |  | Liseth Osorio |
-
+| Código | HU | PHU* | Sprint 1 | Sprint 2 | Responsable |
+|---|---|---|:---:|:---:|---|
+| [HU001](HU001) | Registro de usuario | M | X |  | Jenny Pescador |
+| [HU002](HU002) | Inicio de sesión | S | X |  | Jenny Pescador |
+| [HU005](HU005) | Consulta de profesionales | M | X |  | Liseth Osorio |
+| [HU006](HU006) | Consulta de especialidades médicas | S | X |  | Liseth Osorio |
+| [HU007](HU007) | Consulta de horarios disponibles | M |  | X | Liseth Osorio |
+| [HU008](HU008) | Agendamiento de cita médica | L |  | X | Liseth Osorio |
 
 ## Sprint Backlog (1)
 
