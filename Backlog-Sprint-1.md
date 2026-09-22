@@ -1,9 +1,10 @@
-## Sprint Backlog (1)
+# Backlog Sprint 1
 
-| Código | HU | PHU* | Responsable |
-|---|---|---|---|
-| [HU001](HU001) | Registro de usuario | M | Jenny Pescador |
-| [HU002](HU002) | Inicio de sesión | S | Jenny Pescador |
-| [HU003](HU003) | Recuperación de contraseña | M | Jenny Pescador |
-| [HU004](HU004) | Actualización del perfil | S | Jenny Pescador |
-| [HU005](HU005) | Consulta de profesionales | M | Liseth Osorio |
+## Sprint Backlog 1
+
+| Código | Historia de Usuario | PHU | Responsable |
+|---|---|---:|---|
+| [HU001](HU001) | Registro de usuario | 5 | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
+| [HU002](HU002) | Inicio de sesión | 3 | [Jpescadorb@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
+| [HU006](HU006) | Consulta de especialidades médicas | 3 | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
+| **Total PHU Sprint 1** |  | **11** |  |
