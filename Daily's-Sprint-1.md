@@ -1,0 +1,11 @@
+# Daily 1. Fecha: 21/09/2026 - Hora: 09:00 p.m.
+
+**Invitados** -
+
+**Asistentes - <Developers> Jpescador / Wcolmenares / Losoriop**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU001](HU001) | Jenny Pescador | Revisión de la historia de usuario y diseño del formulario de registro. Definición de los campos necesarios para registrar los datos personales, correo electrónico, contraseña y tipo de usuario. | Ninguno. | Implementar el formulario de registro y comenzar la validación de los campos obligatorios y del correo electrónico. |
+| [HU002](HU002) | Wilson Colmenares | Revisión del proceso de inicio de sesión y definición de los campos necesarios para el acceso de pacientes, profesionales y administradores. | Ninguno. | Implementar la pantalla de inicio de sesión y desarrollar la validación del correo electrónico y contraseña. |
+| [HU006](HU006) | Liseth Osorio | Revisión de la consulta de especialidades médicas y definición de la información que debe mostrarse al paciente, como nombre, descripción y estado de la especialidad. | Falta definir completamente la información que tendrá cada especialidad. | Diseñar e implementar el listado de especialidades médicas y preparar la conexión con la información almacenada. |
