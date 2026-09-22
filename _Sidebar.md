@@ -9,8 +9,6 @@
 - [[Requerimientos]]
 - [[Historias de Usuario]]
 - [[Backlog]]
-
-
 ---
 ## Desarrollo
 - [[Backlog Sprint 1]]
