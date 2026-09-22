@@ -1,4 +1,4 @@
-# Daily 1. Fecha: 21/09/2026 - Hora: 09:00 p.m.
+## Daily 1. Fecha: 21/09/2026 - Hora: 09:00 p.m.
 
 **Invitados** -
 
