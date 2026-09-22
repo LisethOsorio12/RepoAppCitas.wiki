@@ -18,8 +18,3 @@
 - [[Daily's Sprint 1]]
 
 ---
-## Diseño UML de la solución
-
-- 
-
----
