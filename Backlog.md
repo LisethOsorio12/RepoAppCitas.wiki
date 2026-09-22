@@ -3,8 +3,8 @@
 | Código | Historia de Usuario | PHU | Sprint 1 | Sprint 2 | Sprint 3 | Responsable |
 |---|---|---:|:---:|:---:|:---:|---|
 | [HU001](HU001) | Registro de usuario | 5 | X |  |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
-| [HU002](HU002) | Inicio de sesión | 3 | X |  |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
-| [HU003](HU003) | Recuperación de contraseña | 5 |  | X |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
+| [HU002](HU002) | Inicio de sesión | 3 | X |  |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
+| [HU003](HU003) | Recuperación de contraseña | 5 |  | X |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
 | [HU004](HU004) | Actualización del perfil | 3 |  | X |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
 | [HU005](HU005) | Consulta de profesionales | 5 |  | X |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
 | [HU006](HU006) | Consulta de especialidades médicas | 3 | X |  |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
