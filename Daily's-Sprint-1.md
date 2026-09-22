@@ -2,7 +2,7 @@
 
 **Invitados** -
 
-**Asistentes - <Developers> Jpescador / Wcolmenares / Losoriop**
+**Asistentes - <Developers> Jenny Pescador / Wilson Colmenares / Liseth Osorio**
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
