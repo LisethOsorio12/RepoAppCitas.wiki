@@ -24,3 +24,17 @@
 | [HU001](HU001) | Jenny Pescador | Configuración del entorno de desarrollo (Java, Flutter y VS Code). Creación del proyecto en Quarkus con endpoints y validaciones. Creación del proyecto en Flutter y diseño de la interfaz gráfica del formulario de registro. | Ninguno. | Realizar la integración mediante cliente HTTP entre Flutter y Quarkus, y ejecutar pruebas del flujo completo. |
 | [HU002](HU002) | Wilson Colmenares | Configuración del entorno de desarrollo (Java, Flutter y VS Code). Creación del proyecto en Flutter y diseño inicial de la pantalla de inicio de sesión con los campos de correo electrónico y contraseña. | Ninguno. | Continuar con la pantalla de inicio de sesión, implementar la validación de los campos obligatorios y del correo electrónico, y crear el proyecto en Quarkus. |
 | [HU006](HU006) | Liseth Osorio | Implementación inicial del listado de especialidades médicas. Se definió la estructura para mostrar el nombre, descripción y estado de las especialidades disponibles para el paciente. | Falta validar la información definitiva que será almacenada para cada especialidad. | Conectar el listado con la base de datos, mostrar únicamente las especialidades activas y realizar pruebas de consulta. |
+
+
+
+### Daily 3. Fecha: 27/09/2026 - Hora: 07:30 p.m.
+
+**Invitados -**
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU001** | Jenny Pescador | Habilitación y configuración de la base de datos H2 (`application.properties`) y prueba de consultas/tablas. Solución del error de sintaxis HQL en Quarkus. Integración del formulario Flutter con el backend realizando pruebas de persistencia con respuestas exitosas (201 Created) y manejo de errores (400 Bad Request). | Ninguno. | Realizar la batería final de pruebas con casos borde (campos vacíos, duplicados, contraseñas cortas), afinar detalles estéticos del formulario en Flutter y dejar lista la HU001 para la demostración del Sprint Review. |
+| **HU002** | Wilson Colmenares | Creación del proyecto en Quarkus para el backend de autenticación. Implementación del formulario de inicio de sesión en Flutter con validaciones visuales para los campos de correo y contraseña obligatorios. | Ninguno. | Desarrollar el endpoint REST en Quarkus para verificar las credenciales del usuario contra la base de datos H2 y realizar la conexión inicial Frontend-Backend. |
+| **HU006** | Liseth Osorio | Definición del modelo de datos de especialidades médicas. Conexión del backend con la base de datos H2 para consultar y filtrar únicamente las especialidades en estado activo. | Ninguno (Se resolvió la definición de los campos de la entidad especialidad). | Desarrollar la integración HTTP en Flutter para consumir el endpoint de especialidades y renderizar la lista dinámica en la pantalla del paciente. |
