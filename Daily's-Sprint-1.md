@@ -1,4 +1,17 @@
-### Daily 3. Fecha: 27/09/2026 - Hora: 06:59 p.m.
+# Daily 4. Fecha: 28/09/2026 - Hora: 08:00 p.m.
+
+**Invitados** -
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU001](HU001) | Jenny Pescador | Se realizaron ajustes en la pantalla de registro de la aplicación móvil desarrollada en Flutter. Se revisaron los campos de nombre, correo, contraseña y teléfono, y se continuó con las validaciones visuales para evitar el envío de información incompleta. También se verificó el envío de los datos desde la aplicación móvil hacia el backend. | Ninguno. | Continuar con las validaciones del formulario y realizar pruebas desde la aplicación móvil con diferentes datos para identificar y corregir errores antes de conectar completamente el registro con la base de datos. |
+| [HU002](HU002) | Wilson Colmenares | Se avanzó en la pantalla de inicio de sesión de la aplicación móvil en Flutter y en la comunicación inicial con el backend desarrollado en Quarkus. Se realizaron pruebas de envío de correo y contraseña desde el dispositivo o emulador hacia el servicio de autenticación. | Se debe ajustar la respuesta que recibe la aplicación móvil cuando las credenciales no son válidas. | Continuar con la integración entre Flutter y el endpoint de autenticación y ajustar los mensajes que se mostrarán al usuario cuando el inicio de sesión sea correcto o incorrecto. |
+| [HU006](HU006) | Liseth Osorio | Se continuó con la pantalla de especialidades médicas de la aplicación móvil. Se inició el consumo del servicio HTTP desde Flutter y se avanzó en la presentación de las especialidades activas recibidas desde el backend. | Se deben realizar ajustes en la forma en que la información recibida se muestra en la pantalla móvil. | Continuar con la integración del servicio y ajustar el diseño de la lista de especialidades para que la información se visualice correctamente en diferentes tamaños de pantalla. |
+
+
+## Daily 3. Fecha: 27/09/2026 - Hora: 06:59 p.m.
 
 **Invitados -**
 
@@ -11,7 +24,7 @@
 | [HU006](HU006) | Liseth Osorio | Definición del modelo de datos de especialidades médicas. Conexión del backend con la base de datos H2 para consultar y filtrar únicamente las especialidades en estado activo. | Ninguno (Se resolvió la definición de los campos de la entidad especialidad). | Desarrollar la integración HTTP en Flutter para consumir el endpoint de especialidades y renderizar la lista dinámica en la pantalla del paciente. |
 
 
-### Daily 2. Fecha: 23/09/2026 - Hora: 09:30 p.m.
+## Daily 2. Fecha: 23/09/2026 - Hora: 09:30 p.m.
 
 **Invitados -**
 
