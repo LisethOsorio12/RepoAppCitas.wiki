@@ -6,10 +6,7 @@
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU002](HU002) | Wilson Colmenares | Se finalizó la integración entre la pantalla de inicio de sesión en Flutter y el endpoint de autenticación en Quarkus. Se ajustaron los mensajes mostrados al usuario para los casos de credenciales correctas e incorrectas. | Ninguno. | Implementar la lógica para diferenciar el acceso según el tipo de usuario (paciente, profesional o administrador) y realizar las pruebas finales de la HU002. |
-### Daily 4. Fecha: 28/09/2026 - Hora: 09:30 p.m.
-
-**Invitados -**
+| [HU002](HU002) | Wilson Colmenares | Se finalizó la integración entre la pantalla de inicio de sesión en Flutter y el endpoint de autenticación en Quarkus. Se ajustaron los mensajes mostrados al usuario para credenciales correctas e incorrectas, se implementó la lógica para diferenciar el acceso según el tipo de usuario (paciente, profesional o administrador) y se realizaron las pruebas finales del flujo completo. | Ninguno. | HU002 finalizada. |
 
 **Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
 
