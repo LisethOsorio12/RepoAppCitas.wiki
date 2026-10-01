@@ -1,4 +1,4 @@
-# Daily 5. Fecha: 30/09/2026 - Hora: 10:50 p.m.
+## Daily 5. Fecha: 30/09/2026 - Hora: 10:50 p.m.
 
 **Invitados:** -  
 **Asistentes:** Jenny Pescador / Wilson Colmenares / Liseth Osorio
@@ -11,7 +11,7 @@
 
 
 
-### Daily 4. Fecha: 28/09/2026 - Hora: 8:00 p.m.
+## Daily 4. Fecha: 28/09/2026 - Hora: 8:00 p.m.
 
 **Invitados** -
 
