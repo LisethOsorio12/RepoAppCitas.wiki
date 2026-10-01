@@ -12,7 +12,9 @@
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
 |---|---|---|---|---|
-| [HU002](HU002) | Wilson Colmenares | Se avanzó en la pantalla de inicio de sesión de la aplicación móvil en Flutter y en la comunicación inicial con el backend desarrollado en Quarkus. Se realizaron pruebas de envío de correo y contraseña desde el dispositivo o emulador hacia el servicio de autenticación. | Se debe ajustar la respuesta que recibe la aplicación móvil cuando las credenciales no son válidas. | Continuar con la integración entre Flutter y el endpoint de autenticación y ajustar los mensajes que se mostrarán al usuario cuando el inicio de sesión sea correcto o incorrecto. |## Daily 4. Fecha: 28/09/2026 - Hora: 08:00 p.m.
+| [HU002](HU002) | Wilson Colmenares | Se avanzó en la pantalla de inicio de sesión de la aplicación móvil en Flutter y en la comunicación inicial con el backend desarrollado en Quarkus. Se realizaron pruebas de envío de correo y contraseña desde el dispositivo o emulador hacia el servicio de autenticación. | Se debe ajustar la respuesta que recibe la aplicación móvil cuando las credenciales no son válidas. | Continuar con la integración entre Flutter y el endpoint de autenticación y ajustar los mensajes que se mostrarán al usuario cuando el inicio de sesión sea correcto o incorrecto. |## Daily 
+
+### Daily 4. Fecha: 28/09/2026 - Hora: 8:00 p.m.
 
 **Invitados** -
 
