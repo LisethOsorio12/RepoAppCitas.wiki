@@ -11,9 +11,9 @@
 - [[Backlog]]
 ---
 ## Desarrollo
-- [[Backlog Sprint 1]]
-<!-- - - [[Backlog Sprint 2]] -->
-- [[Daily's Sprint 1]]
+* **Sprint #1**
+- [[Backlog 1]]
+- [[Daily's 1]]
 ---
 
 
