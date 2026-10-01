@@ -13,9 +13,9 @@
 ## Desarrollo
 - [[Backlog Sprint 1]]
 <!-- - - [[Backlog Sprint 2]] -->
-<!-- - - [[Daily's]] -->
-
+- [[Daily's Sprint 1]]
 ---
 
+## Formatos
 
 ---
