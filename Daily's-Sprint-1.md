@@ -1,14 +1,15 @@
+# Daily 5. Fecha: 30/09/2026 - Hora: 10:50 p.m.
 
-### Daily 5. Fecha: 30/09/2026 - Hora: 09:30 p.m.
-
-**Invitados -**
-
-**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+**Invitados:** -  
+**Asistentes:** Jenny Pescador / Wilson Colmenares / Liseth Osorio
 
 | HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
-|---|---|---|---|---|
+| :--- | :--- | :--- | :--- | :--- |
+| [HU001](HU001) | Jenny Pescador | Finalización exitosa de la integración entre Flutter y Quarkus. Se validaron los casos de prueba para usuarios duplicados (correo y documento) y selección de tipo de cuenta. Inserción correcta de registros en la base de datos con alertas de confirmación. | Ninguno. | Documentar las pruebas realizadas, realizar el cierre y entrega formal de la HU001 en la Wiki/Backlog y quedar disponible para apoyar la siguiente HU del Sprint. |
 | [HU002](HU002) | Wilson Colmenares | Se finalizó la integración entre la pantalla de inicio de sesión en Flutter y el endpoint de autenticación en Quarkus. Se ajustaron los mensajes mostrados al usuario para credenciales correctas e incorrectas, se implementó la lógica para diferenciar el acceso según el tipo de usuario (paciente, profesional o administrador) y se realizaron las pruebas finales del flujo completo. | Ninguno. | HU002 finalizada. |
- 
+| [HU006](HU006) | Liseth Osorio | Se corrigió el diseño responsivo de la lista de especialidades en Flutter para diferentes tamaños de pantalla y se completó la integración con el servicio de consulta en Quarkus. | Ninguno. | Realizar pruebas finales de rendimiento y carga de datos de especialidades médicas para dar por concluida la HU006. |
+
+
 
 ### Daily 4. Fecha: 28/09/2026 - Hora: 8:00 p.m.
 
