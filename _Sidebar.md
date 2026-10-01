@@ -16,6 +16,5 @@
 - [[Daily's Sprint 1]]
 ---
 
-## Formatos
 
 ---
