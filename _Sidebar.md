@@ -12,8 +12,8 @@
 ---
 ## Desarrollo
 * **Sprint #1**
-- [[Backlog 1]]
-- [[Daily's 1]]
+* [Backlog](Backlog-Sprint-1)
+* [Daily's](Daily's-Sprint-1)
 ---
 
 
