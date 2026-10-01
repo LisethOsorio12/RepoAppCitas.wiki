@@ -1,4 +1,23 @@
-## Daily 4. Fecha: 28/09/2026 - Hora: 08:00 p.m.
+### Daily 5. Fecha: 30/09/2026 - Hora: 09:30 p.m.
+
+**Invitados -**
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU002](HU002) | Wilson Colmenares | Se finalizó la integración entre la pantalla de inicio de sesión en Flutter y el endpoint de autenticación en Quarkus. Se ajustaron los mensajes mostrados al usuario para los casos de credenciales correctas e incorrectas, y se verificó el acceso diferenciado según el tipo de usuario (paciente, profesional o administrador). | Ninguno. | Realizar pruebas finales de la historia de usuario HU002 y dejarla lista para revisión. |
+
+
+### Daily 4. Fecha: 28/09/2026 - Hora: 09:30 p.m.
+
+**Invitados -**
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU002](HU002) | Wilson Colmenares | Se avanzó en la pantalla de inicio de sesión de la aplicación móvil en Flutter y en la comunicación inicial con el backend desarrollado en Quarkus. Se realizaron pruebas de envío de correo y contraseña desde el dispositivo o emulador hacia el servicio de autenticación. | Se debe ajustar la respuesta que recibe la aplicación móvil cuando las credenciales no son válidas. | Continuar con la integración entre Flutter y el endpoint de autenticación y ajustar los mensajes que se mostrarán al usuario cuando el inicio de sesión sea correcto o incorrecto. |## Daily 4. Fecha: 28/09/2026 - Hora: 08:00 p.m.
 
 **Invitados** -
 
