@@ -1,7 +1,7 @@
 # 🔄 Retrospectiva Scrum: Sprint 1
 
 **Fecha:** 3 de Octubre, 2026  
-**Facilitador:** Jenny Pescador  
+**Facilitador:**  
 **Equipo:** Equipo de Desarrollo Citas Médicas (Jenny Pescador, Wilson Colmenares, Liseth Osorio)
 
 ---
