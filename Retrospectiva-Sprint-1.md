@@ -3,7 +3,7 @@ Vinni - edited this page 3 days ago · 3 revisions
 # 🔄 Retrospectiva Scrum: Sprint 1
 
 **Fecha:** 30 de Septiembre, 2026  
-**Facilitador:** Vinni  
+**Facilitador:** 
 **Equipo:** Equipo de Desarrollo Citas Médicas (Jenny Pescador, Wilson Colmenares, Liseth Osorio)  
 **Proyecto:** App de agendamiento de citas médicas  
 
