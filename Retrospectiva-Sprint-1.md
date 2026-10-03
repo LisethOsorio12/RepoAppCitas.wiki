@@ -8,7 +8,7 @@
 
 ## 📊 Resumen del Sprint
 
-* **Objetivo del Sprint (Sprint Goal):** Implementar la arquitectura base (Quarkus + PostgreSQL + Flutter) y completar la HU001 (Registro de Usuario) garantizando la validación de datos, conectividad cliente-servidor y persistencia.
+* **Objetivo del Sprint (Sprint Goal):** 
 * **Métricas Clave:**
   * **Puntos de historia comprometidos:** 11 PH
   * **Puntos de historia terminados:** 11 PH
