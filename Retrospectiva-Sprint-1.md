@@ -13,17 +13,17 @@
 
 ---
 
-## 🧩 Dinámica de la Retrospectiva: El Barco Velero (Sailboat)
+## 🧩 Dinámica de la Retrospectiva: 
 
-### ⛵ 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
+### ⛵ 1. ¿Qué nos impulsó a avanzar? 
 * **Comunicación activa y apoyo mutuo:** 
 * **Adopción exitosa del Stack:** 
 
-### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
+### ⚓ 2. ¿Qué nos frenó o detuvo? 
 * **Desalineación inicial de entornos:** 
 * **Falta de estándares de código compartidos:** 
 
-### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
+### 🦈 3. ¿Qué peligros o riesgos detectamos? 
 * **Bus Factor / Sobrecarga por componentes:** 
 * **Falta de pruebas automatizadas compartidas:** 
 ---
