@@ -1,80 +1,73 @@
-# 🔄 Retrospectiva Scrum - Sprint 1
+Vinni - edited this page 3 days ago · 3 revisions
 
-* **Fecha:** 03 de Octubre, 2026
-* **Facilitador:** [Nombre del Facilitador]
-* **Equipo:** [Nombre del Equipo]
-* **Proyecto:** Plataforma de Gestión Médica / Salud
+# 🔄 Retrospectiva Scrum: Sprint 1
+
+**Fecha:** 30 de Septiembre, 2026  
+**Facilitador:** Vinni  
+**Equipo:** Equipo de Desarrollo Citas Médicas (Jenny Pescador, Wilson Colmenares, Liseth Osorio)  
+**Proyecto:** App de agendamiento de citas médicas  
 
 ---
 
 ## 📊 Resumen del Sprint
 
-* **Objetivo del Sprint (Sprint Goal):** Implementar las funcionalidades base de autenticación de usuarios y la consulta inicial del catálogo de especialidades médicas.
+* **Objetivo del Sprint (Sprint Goal):** Desarrollar la autenticación básica de usuarios (registro e inicio de sesión) y permitir la visualización inicial de las especialidades médicas disponibles en la aplicación[cite: 1].
 * **Métricas Clave:**
-  * **Puntos de historia comprometidos:** 11 PHU
-  * **Puntos de historia terminados:** 11 PHU
-  * **Velocidad del equipo:** 11 PHU
-
-### 📋 Historias de Usuario Trabajadas (Sprint Backlog 1)
-
-| Código | Historia de Usuario | PHU | Estado |
-| :--- | :--- | :---: | :---: |
-| **HU001** | Registro de usuario | 5 | Finalizado |
-| **HU002** | Inicio de sesión | 3 | Finalizado |
-| **HU006** | Consulta de especialidades médicas | 3 | Finalizado |
-| **Total** | | **11** | **100% Completado** |
+  * **Puntos de historia comprometidos:** 11 PHU[cite: 1]
+  * **Puntos de historia terminados:** 11 PHU[cite: 1]
+  * **Velocidad del equipo:** 11 PHU[cite: 1]
 
 ---
 
-## 🧩 Dinámica de la Retrospectiva: El Barco Velero (Sailboat)
+## 🧩 Dinámica de la Retrospectiva
 
-### ⛵ 1. ¿Qué nos impulsó a avanzar? (Viento en las velas)
-* **Cumplimiento del Backlog:** Se completaron las 3 historias de usuario planificadas (HU001, HU002 y HU006), logrando entregar los 11 PHU comprometidos.
-* **Bases Técnicas Sólidas:** Se estructuraron adecuadamente los módulos de onboarding y seguridad que servirán de base para los siguientes módulos del sistema médico.
+### ⛵ 1. ¿Qué nos impulsó a avanzar?
+* **[Trabajo en equipo y colaboración]:** Logramos completar las 11 PHU planteadas para el Sprint 1 (HU001, HU002 y HU006) apoyándonos mutuamente cuando alguno tenía dudas con el código[cite: 1].
+* **[Comunicación constante]:** El uso de herramientas de mensajería y la aclaración rápida de los criterios de aceptación nos permitieron avanzar fluido en las historias de registro y login[cite: 1].
 
-### ⚓ 2. ¿Qué nos frenó o detuvo? (Anclas)
-* **Pruebas Manuales Extensas:** Alto tiempo invertido en la validación manual de flujos de registro e inicio de sesión.
-* **Falta de Claridad en Criterios de Aceptación:** Dudas puntuales durante el desarrollo sobre el *Definition of Done* (DoD) de las historias de usuario.
+### ⚓ 2. ¿Qué nos frenó o detuvo?
+* **[Curva de aprendizaje / Entorno]:** Al inicio perdimos algo de tiempo configurando el entorno local de desarrollo y sincronizando el repositorio del proyecto.
+* **[Integración de la base de datos]:** Se nos complicó un poco conectar correctamente las validaciones del usuario en la HU001 (Registro) con la base de datos[cite: 1].
 
-### 🦈 3. ¿Qué peligros o riesgos detectamos? (Tiburones)
-* **Silos de Conocimiento (Bus Factor):** Dependencia de una sola persona para la configuración de entornos y reglas del dominio médico.
-* **Cuello de Botella en QA:** Si aumenta la carga de historias en los próximos sprints, las pruebas manuales ralentizarán la entrega.
+### 🦈 3. ¿Qué peligros o riesgos detectamos?
+* **[Pruebas a última hora]:** Dejar las pruebas del módulo de inicio de sesión y consulta de especialidades para el final del sprint casi frena la entrega a tiempo[cite: 1].
+* **[Falta de estandarización en el código]:** Como cada uno programó su parte, notamos diferencias en el estilo del código que pueden dificultar el desarrollo de los siguientes sprints.
 
 ---
 
-## ❓ Preguntas de Evaluación Obligatorias
+## 💡 Ideas de Mejora (Brainstorming)
 
-### 🟢 ¿Qué hicimos bien?
-1. Entregar el 100% de los Puntos de Historia comprometidos en el Sprint 1 (HU001, HU002 y HU006).
-2. Priorizar el valor de negocio inicial integrando el acceso seguro y la consulta del catálogo de especialidades médicas.
-3. Mantener una estimación acertada de la capacidad del equipo (11 PHU).
-
-### 🔴 ¿Qué no hicimos tan bien?
-1. Depender en exceso de pruebas manuales para validar los flujos de autenticación.
-2. Iniciar la ejecución de algunas historias con criterios de aceptación o *Definition of Done* poco visibles.
-3. No distribuir de forma equitativa el conocimiento del entorno de desarrollo entre todo el equipo.
-
-### 🔵 ¿Qué debemos mantener?
-1. El enfoque claro en los objetivos centrales del Sprint (*Sprint Goal*).
-2. El ritmo de estimación realista aplicado al Sprint Backlog.
-3. La colaboración abierta y comunicación constante entre el equipo de desarrollo y el Product Owner.
-
-### ⚠️ ¿Qué debemos evitar?
-1. Arrancar el desarrollo de historias sin tener el *Definition of Done* (DoD) formalmente acordado.
-2. Postergar la automatización de pruebas para etapas avanzadas del proyecto.
-3. Permitir concentrar el conocimiento técnico o de negocio en un solo integrante.
+* **[Idea 1]** -> Crear una pequeña guía de estándares de código o linters para asegurarnos de que todo el proyecto quede uniforme.
+* **[Idea 2]** -> Hacer pruebas continuas a medida que terminemos cada HU en lugar de acumularlas al final del sprint.
 
 ---
 
 ## 🎯 Plan de Acción (Action Items)
 
 | # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
-| :-: | :--- | :--- | :--- |
-| **1** | Automatizar las pruebas del módulo de login y registro. | `@DesarrolladorA` | Reducir el tiempo de QA en un 50% para flujos de autenticación. |
-| **2** | Definir el *Definition of Done* (DoD) antes del Planning. | `@ProductOwner` | Lista de criterios visible y validada en el tablero de Jira. |
+|---|---|---|---|
+| **1** | Realizar pruebas unitarias e integración en paralelo a medida que se programe cada HU | @WilsonColmenares / @LisethOsorio | Reducir incidencias en QA y entregar antes del cierre del sprint |
+| **2** | Definir los DoD (Definition of Done) antes del Planning y acordar el formato de código | @JennyPescador | Lista visible en el tablero de Jira y guía de código compartida |
 
 ---
 
-## 💬 Conclusiones del Equipo
+## 💬 Preguntas Obligatorias y Conclusiones del Equipo
 
-> *"La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables."*
+* **¿Qué hicimos bien?**
+  * Cumplimos con el 100% de los Puntos de Historia de Usuario asignados al Sprint 1 (HU001, HU002 y HU006)[cite: 1].
+  * Mantuvimos buena disposición para ayudarnos entre los tres (Jenny, Wilson y Liseth) cuando alguien se trababa con alguna funcionalidad.
+  * Definimos adecuadamente el alcance inicial del agendamiento de citas médicas sin sobrecargarnos[cite: 1].
+
+* **¿Qué no hicimos tan bien?**
+  * Nos faltó organizar mejor los tiempos de entrega individual, dejando la integración final del login y la consulta de especialidades muy justa al cierre del sprint[cite: 1].
+  * No definimos reglas claras de revisión de código (pull requests) antes de subir los cambios al repositorio principal.
+
+* **¿Qué debemos mantener?**
+  * La buena comunicación interna y las ganas de resolver los problemas rápido en equipo.
+  * Mantener el compromiso de cumplir con el objetivo trazado para cada sprint.
+
+* **¿Qué debemos evitar?**
+  * Procrastinar las tareas de integración o dejar las pruebas para el último día del sprint.
+  * Asumir cosas sobre los requerimientos sin consultarle antes al equipo o al facilitador.
+
+**Cierre:** *"La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables."*
