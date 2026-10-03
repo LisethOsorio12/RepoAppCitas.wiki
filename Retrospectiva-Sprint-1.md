@@ -1,4 +1,4 @@
-# 🔄 Retrospectiva Scrum: Sprint 1
+# 🔄 Retrospectiva Scrum: Sprint 1 / App agendamiento de citas médicas
 
 **Fecha:** 3 de Octubre, 2026  
 **Facilitador:**  
