@@ -10,6 +10,10 @@
 
 * **Objetivo del Sprint (Sprint Goal):** 
 * **Métricas Clave:**
+* **Puntos de historia comprometidos:** 
+  * **Puntos de historia terminados:** 
+  * **Velocidad del equipo:** 
+
 
 ---
 
