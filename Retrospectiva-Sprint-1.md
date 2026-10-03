@@ -10,9 +10,6 @@
 
 * **Objetivo del Sprint (Sprint Goal):** 
 * **Métricas Clave:**
-  * **Puntos de historia comprometidos:** 11 PH
-  * **Puntos de historia terminados:** 11 PH
-  * **Velocidad del equipo:** 11 PH
 
 ---
 
