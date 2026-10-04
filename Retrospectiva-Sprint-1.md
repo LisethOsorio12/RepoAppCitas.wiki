@@ -11,26 +11,26 @@ Vinni - edited this page 3 days ago · 3 revisions
 
 ## 📊 Resumen del Sprint
 
-* **Objetivo del Sprint (Sprint Goal):** Desarrollar la autenticación básica de usuarios (registro e inicio de sesión) y permitir la visualización inicial de las especialidades médicas disponibles en la aplicación[cite: 1].
+* **Objetivo del Sprint (Sprint Goal):** Desarrollar la autenticación básica de usuarios (registro e inicio de sesión) y permitir la visualización inicial de las especialidades médicas disponibles en la aplicación.
 * **Métricas Clave:**
-  * **Puntos de historia comprometidos:** 11 PHU[cite: 1]
-  * **Puntos de historia terminados:** 11 PHU[cite: 1]
-  * **Velocidad del equipo:** 11 PHU[cite: 1]
+  * **Puntos de historia comprometidos:** 11 PHU
+  * **Puntos de historia terminados:** 11 PHU
+  * **Velocidad del equipo:** 11 PHU
 
 ---
 
 ## 🧩 Dinámica de la Retrospectiva
 
 ### ⛵ 1. ¿Qué nos impulsó a avanzar?
-* **[Trabajo en equipo y colaboración]:** Logramos completar las 11 PHU planteadas para el Sprint 1 (HU001, HU002 y HU006) apoyándonos mutuamente cuando alguno tenía dudas con el código[cite: 1].
-* **[Comunicación constante]:** El uso de herramientas de mensajería y la aclaración rápida de los criterios de aceptación nos permitieron avanzar fluido en las historias de registro y login[cite: 1].
+* **[Trabajo en equipo y colaboración]:** Logramos completar las 11 PHU planteadas para el Sprint 1 (HU001, HU002 y HU006) apoyándonos mutuamente cuando alguno tenía dudas con el código.
+* **[Comunicación constante]:** El uso de herramientas de mensajería y la aclaración rápida de los criterios de aceptación nos permitieron avanzar fluido en las historias de registro y login.
 
 ### ⚓ 2. ¿Qué nos frenó o detuvo?
 * **[Curva de aprendizaje / Entorno]:** Al inicio perdimos algo de tiempo configurando el entorno local de desarrollo y sincronizando el repositorio del proyecto.
-* **[Integración de la base de datos]:** Se nos complicó un poco conectar correctamente las validaciones del usuario en la HU001 (Registro) con la base de datos[cite: 1].
+* **[Integración de la base de datos]:** Se nos complicó un poco conectar correctamente las validaciones del usuario en la HU001 (Registro) con la base de datos.
 
 ### 🦈 3. ¿Qué peligros o riesgos detectamos?
-* **[Pruebas a última hora]:** Dejar las pruebas del módulo de inicio de sesión y consulta de especialidades para el final del sprint casi frena la entrega a tiempo[cite: 1].
+* **[Pruebas a última hora]:** Dejar las pruebas del módulo de inicio de sesión y consulta de especialidades para el final del sprint casi frena la entrega a tiempo.
 * **[Falta de estandarización en el código]:** Como cada uno programó su parte, notamos diferencias en el estilo del código que pueden dificultar el desarrollo de los siguientes sprints.
 
 ---
@@ -54,12 +54,12 @@ Vinni - edited this page 3 days ago · 3 revisions
 ## 💬 Preguntas Obligatorias y Conclusiones del Equipo
 
 * **¿Qué hicimos bien?**
-  * Cumplimos con el 100% de los Puntos de Historia de Usuario asignados al Sprint 1 (HU001, HU002 y HU006)[cite: 1].
+  * Cumplimos con el 100% de los Puntos de Historia de Usuario asignados al Sprint 1 (HU001, HU002 y HU006).
   * Mantuvimos buena disposición para ayudarnos entre los tres (Jenny, Wilson y Liseth) cuando alguien se trababa con alguna funcionalidad.
-  * Definimos adecuadamente el alcance inicial del agendamiento de citas médicas sin sobrecargarnos[cite: 1].
+  * Definimos adecuadamente el alcance inicial del agendamiento de citas médicas sin sobrecargarnos.
 
 * **¿Qué no hicimos tan bien?**
-  * Nos faltó organizar mejor los tiempos de entrega individual, dejando la integración final del login y la consulta de especialidades muy justa al cierre del sprint[cite: 1].
+  * Nos faltó organizar mejor los tiempos de entrega individual, dejando la integración final del login y la consulta de especialidades muy justa al cierre del sprint.
   * No definimos reglas claras de revisión de código (pull requests) antes de subir los cambios al repositorio principal.
 
 * **¿Qué debemos mantener?**
