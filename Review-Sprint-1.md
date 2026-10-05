@@ -10,4 +10,4 @@ https://drive.google.com/file/d/1iluvwdIW_Gz4rcsuw7LdxrsJ3oQYx8Mc/view?usp=drive
 
 HU002-Liseth Osorio Parra
 
-https://drive.google.com/file/d/1DKRwpnVQrA1zjuipOKtl6DzPemAcTJ0I/view?usp=sharing
+https://drive.google.com/file/d/1DKRwpnVQrA1zjuipOKtl6DzPemAcTJ0I/view?usp=drive_link
