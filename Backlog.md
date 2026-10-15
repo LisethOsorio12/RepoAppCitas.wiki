@@ -23,4 +23,4 @@
 | [HU019](HU019) | Gestión de especialidades médicas | 5 |  |  |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
 | [HU020](HU020) | Gestión de usuarios y roles | 5 |  |  |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
 | [HU021](HU021) | Consulta del historial de citas | 5 |  |  |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
-| [HU022](HU022) | Búsqueda y filtrado de profesionales | 5 |  | X |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
+| [HU022](HU022) | Búsqueda y filtrado de profesionales | 5 |  |  |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
