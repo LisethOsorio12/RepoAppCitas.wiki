@@ -19,6 +19,9 @@
   * [Review 1](Review-Sprint-1)
 
 ---
+* **Sprint #2**
 
+  * [Backlog 2](Backlog-Sprint-2)
+  * [Daily's 2](Daily's-Sprint-2)
 
 ---
