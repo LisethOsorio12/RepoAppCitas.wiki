@@ -1,3 +1,16 @@
+## Daily 2. Fecha: 19/10/2026 - Hora: 09:45p.m.
+
+**Invitados** -
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+|---|---|---|---|---|
+| [HU008](HU008) | Wilson Colmenares | Diseño preliminar de las pantallas de selección de especialidad y profesional en Flutter. Inicio del modelado de las entidades `Especialidad` y `Medico` en Quarkus.[cite: 4] | Se requiere confirmación de las reglas de negocio sobre la cantidad máxima de citas por día por profesional. | Finalizar las vistas de selección de fecha y hora en Flutter y crear las entidades JPA e interfaces de repositorio en Quarkus. |
+| [HU010](HU010) | Jenny Pescador | Creación de la tabla `citas` en PostgreSQL/pgAdmin 4 con datos de prueba. Implementación de la entidad `Cita.java` y del endpoint `GET /api/citas/usuario/{idUsuario}` en Quarkus con pruebas exitosas en navegador/Postman.[cite: 4] | Falta definir cómo se agruparán y ordenarán las citas por estado en la interfaz de Flutter.[cite: 4] | Crear el modelo `Cita`, el servicio HTTP (`CitaService`) y la pantalla `mis_citas_screen.dart` en Flutter para realizar la integración con el backend.[cite: 4] |
+| [HU012](HU012) | Liseth Osorio | Diseño del flujo de reprogramación en Flutter y definición del DTO/Entidad para la actualización de fechas en Quarkus.[cite: 4] | Pendiente definir si la reprogramación tiene un límite máximo de intentos o de horas de anticipación. | Desarrollar la pantalla de selección de nueva fecha/hora en Flutter y crear el endpoint `PUT` en Quarkus para actualizar la cita y liberar el cupo previo.[cite: 4] |
+
+
 ## Daily 1. Fecha: 18/10/2026 - Hora: 09:00 p.m.
 
 **Invitados** -
