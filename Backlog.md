@@ -11,9 +11,9 @@
 | [HU007](HU007) | Consulta de horarios disponibles | 5 |  |  |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
 | [HU008](HU008) | Agendamiento de cita médica | 8 |  | X |  | [Wcolmenaresf@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
 | [HU009](HU009) | Confirmación de cita | 3 |  |  |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
-| [HU010](HU010) | Consulta de mis citas | 5 |  | X |  | [Losoriop@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
+| [HU010](HU010) | Consulta de mis citas | 5 |  | X |  | [Jpescadorb@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
 | [HU011](HU011) | Cancelación de cita | 5 |  |  |  | [Jpescadorb@ucentral.edu.co](mailto:Jpescadorb@ucentral.edu.co) |
-| [HU012](HU012) | Reprogramación de cita | 8 |  | X |  | [Jpescadorb@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
+| [HU012](HU012) | Reprogramación de cita | 8 |  | X |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
 | [HU013](HU013) | Configuración de disponibilidad | 8 |  |  |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
 | [HU014](HU014) | Consulta de agenda | 5 |  |  |  | [Wcolmenaresf@ucentral.edu.co](mailto:Wcolmenaresf@ucentral.edu.co) |
 | [HU015](HU015) | Actualización del estado de las citas | 5 |  |  |  | [Losoriop@ucentral.edu.co](mailto:Losoriop@ucentral.edu.co) |
