@@ -69,4 +69,8 @@
   * La colaboración estrecha para diagnosticar y corregir errores de código/compilación de inmediato.
   * El compromiso de mantener la calidad visual y de arquitectura en cada módulo desarrollado.
 
-* **¿Qué
+* **¿Qué debemos evitar?**
+  * Posponer la infraestructura en la nube y el despliegue para los últimos días del sprint.
+  * Iniciar la fase de pruebas integradas de funcionalidades críticas cuando el tiempo de entrega es muy ajustado.
+
+> **Cierre:** *"La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables."*
