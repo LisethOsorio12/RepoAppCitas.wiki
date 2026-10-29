@@ -1,3 +1,18 @@
+## Daily 4. Fecha: 28/10/2026 - Hora: 07:20p.m.
+
+**Invitados** -
+
+**Asistentes - Jenny Pescador / Wilson Colmenares / Liseth Osorio**
+
+| HU | Development | ¿Qué ha hecho? | ¿Existe algún bloqueante? | ¿Qué voy a hacer? |
+| :--- | :--- | :--- | :--- | :--- |
+| **HU008** | **Wilson Colmenares** | Desarrollo del servicio REST en Quarkus para consultar la disponibilidad de citas y conexión con la pantalla de selección en Flutter. | Se requiere finalizar la integración del frontend con el endpoint de disponibilidad para bloquear cupos en tiempo real. | Probar el flujo completo de selección de citas en dispositivo Android y apoyar en la configuración del despliegue en la nube. |
+| **HU010** | **Jenny Pescador** | Ajuste visual del listado de citas con diseño en tarjeta, gradiente azul, pestañas (Próximas/Histórico), modal de detalles y filtro dinámico por usuario. Sincronización del código fuente en GitHub. | Proceso de despliegue de la base de datos PostgreSQL y backend Quarkus en la nube (Cloud/Render) en progreso (no finalizado). | Concluir la configuración del servicio Cloud en Render, conectar la API pública en Flutter y generar/ejecutar la APK en dispositivo móvil Android. |
+| **HU012** | **Liseth Osorio** | Integración de la pantalla de reprogramación en Flutter con el endpoint `PUT /api/citas/{id}` en Quarkus y lógica de liberación de cupo previo. | Pendiente por finalizar las pruebas de ejecución del flujo de reprogramación de citas. | Finalizar las pruebas de ejecución locales del endpoint y la interfaz en Flutter para dejar la historia lista para despliegue. |
+
+---
+
+
 ## Daily 3. Fecha: 26/10/2026 - Hora: 09:10p.m.
 
 **Invitados** -
