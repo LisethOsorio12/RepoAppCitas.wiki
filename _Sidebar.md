@@ -23,5 +23,6 @@
 
   * [Backlog 2](Backlog-Sprint-2)
   * [Daily's 2](Daily's-Sprint-2)
-
+  * [Retrospectiva 2](Retrospectiva-Sprint-2)
+  * [Review 2](Review-Sprint-2)
 ---
