@@ -55,7 +55,7 @@
 
 ## ❌ ¿Qué salió mal?
 
-- No previmos a tiempo el despliegue en la nube, así que la configuración de Render tomó más de lo planeado.
+- No previmos a tiempo el despliegue en la nube, así que la configuración de Cloud tomó más de lo planeado.
 - Las pruebas de HU012 se dejaron para el final, igual que en el Sprint 1, y retrasaron el cierre de la historia.
 - Hubo diferencias de esquema entre la base local (pgAdmin) y la base en la nube que tocó sincronizar a mano.
 - Tuvimos errores de compilación de widgets y de parseo de fechas en Flutter.
