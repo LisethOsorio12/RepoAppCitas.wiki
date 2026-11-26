@@ -7,70 +7,114 @@
 
 ---
 
-## 📊 Resumen del Sprint
+# 🔁 Retrospectiva Sprint 2 – MediAgenda
 
-* **Objetivo del Sprint (Sprint Goal):** Desarrollar la selección y agendamiento de citas médicas (HU008), implementar la consulta completa del historial y detalle de citas del paciente (HU010), e integrar el flujo de reprogramación con liberación de cupos (HU012), conectando el sistema a un entorno en la nube (Cloud/GitHub) y permitiendo su ejecución móvil en Android.
-* **Métricas Clave:**
-  * **Puntos de historia comprometidos:** 21 PHU
-  * **Puntos de historia terminados:** 14 PHU
-  * **Velocidad del equipo:** 14 PHU (7 PHU correspondientes a la HU012 pendientes por cierre de pruebas y despliegue final en Cloud).
-
----
-
-## 🧩 Dinámica de la Retrospectiva
-
-### ⛵ 1. ¿Qué nos impulsó a avanzar?
-* **[Cohesión en el Frontend y UX]:** Logramos una interfaz unificada en Flutter con gradiente azul profesional, modales emergentes de detalle, cálculo y formateo preciso de fechas (`DD/MM/YYYY - HH:MM AM/PM`) y selector dinámico de usuario sin errores de compilación.
-* **[Integración y Control de Versiones]:** Se consolidó y sincronizó con éxito el repositorio centralizado en GitHub (`restaurante-G4/App-agendamiento-de-citas-medicas`), alineando los proyectos de Quarkus y Flutter.
-* **[Cumplimiento de historias clave]:** Se completó el desarrollo funcional y las pruebas e integración del listado y detalle de citas para **HU010** y la selección/disponibilidad para **HU008**.
-
-### ⚓ 2. ¿Qué nos frenó o detuvo?
-* **[Despliegue e infraestructura en la Nube - HU010/General]:** La configuración de la base de datos PostgreSQL en la nube (Render) y la migración del backend Quarkus desde GitHub tomó más tiempo del estimado, dejando la conexión remota en proceso al cierre del sprint.
-* **[Pruebas de ejecución en lógica compleja - HU012]:** La historia de reprogramación de citas requirió validaciones estrictas de liberación de cupos previos y restricciones de tiempo (24 horas), lo que retrasó la finalización de sus pruebas de ejecución integradas.
-* **[Ajustes de modelos y parseo en Flutter]:** Se presentaron errores puntuales de compilación al formatear fechas provenientes de PostgreSQL y en el maquetado de widgets (como errores de argumentos en `Center`), requiriendo refactorización sobre la marcha.
-
-### 🦈 3. ¿Qué peligros o riesgos detectamos?
-* **[Dependencia de la API en la Nube para la APK Android]:** Si no se concluye el despliegue del backend en Render, la compilación de la APK móvil no podrá consumir datos reales desde dispositivos celulares fuera de la red local.
-* **[Acumulación de PHU no cerradas]:** Dejar las pruebas de ejecución de la HU012 para la fase final del sprint impidió contabilizar sus 7 PHU dentro de la velocidad terminada de este sprint.
-* **[Sincronización de esquemas entre Local y Cloud]:** Riesgo de discrepancias entre las tablas de PostgreSQL locales en pgAdmin 4 y la base de datos remota en la nube al insertar registros de prueba.
+| Campo | Detalle |
+|---|---|
+| **Proyecto** | MediAgenda – App de agendamiento de citas médicas |
+| **Sprint** | Sprint 2 |
+| **Fecha de retrospectiva** | 28 de octubre de 2026 |
+| **Fecha de actualización (cierre)** | 25 de noviembre de 2026 |
+| **Facilitador** | Jenny Teresa Pescador Bañol |
+| **Participantes** | Wilson Steven Colmenares Franco, Liseth Katherine Osorio Parra, Jenny Teresa Pescador Bañol |
+| **Estado del Sprint** | ✅ **Finalizado – 100 % de lo comprometido entregado** |
 
 ---
 
-## 💡 Ideas de Mejora (Brainstorming)
+## 🎯 Objetivo del Sprint
 
-* **[Idea 1] ->** Priorizar la configuración del entorno en la nube (Cloud) desde el día 1 del sprint para no dejar la infraestructura como un cuello de botella al final.
-* **[Idea 2] ->** Ejecutar pruebas integradas E2E de historias complejas (como la reprogramación HU012) a medida que se entregan los endpoints en Quarkus, evitando acumular validaciones.
-* **[Idea 3] ->** Generar compilaciones de prueba (APK en Android) en etapas intermedias del sprint para validar la conectividad del cliente móvil con tiempo.
+1. **HU008:** Seleccionar y agendar citas médicas según la disponibilidad de los profesionales.
+2. **HU010:** Consultar el historial completo de mis citas y ver el detalle de cada una.
+3. **HU012:** Reprogramar una cita, liberando el horario anterior y respetando la regla de 24 horas.
+4. Conectar la app a la nube (PostgreSQL + Quarkus en Render) y ejecutarla en un dispositivo Android físico.
 
----
-
-## 🎯 Plan de Acción (Action Items)
-
-| # | Acción Concreta | Responsable (Owner) | Criterio de Aceptación / Éxito |
-| :---: | :--- | :--- | :--- |
-| **1** | Finalizar la conexión de PostgreSQL y el despliegue del backend Quarkus en Render desde GitHub | **@JennyPescador** | API pública respondiendo a peticiones HTTP y conectada con la base de datos Cloud. |
-| **2** | Culminar la batería de pruebas de ejecución locales e integración de la HU012 (Reprogramación) | **@LisethOsorio** | Endpoint `PUT /api/citas/{id}` validado y libre de errores en la interfaz de Flutter. |
-| **3** | Configurar la URL Cloud en Flutter, generar la APK Release y ejecutar en dispositivo móvil Android | **@WilsonColmenares / @JennyPescador** | Aplicación instalada y funcionando en un celular Android físico consumiendo la nube. |
+**Resultado:** ✅ Se cumplieron los cuatro objetivos.
 
 ---
 
-## 💬 Preguntas Obligatorias y Conclusiones del Equipo
+## 📊 Métricas del Sprint
 
-* **¿Qué hicimos bien?**
-  * Diseñamos una arquitectura limpia y profesional en Flutter con soporte dinámico para cambio de usuario, pestañas organizadas (Próximas/Histórico) y modales de detalle.
-  * Mantuvimos la sincronización constante del código fuente en el repositorio oficial de GitHub.
-  * Resolvimos de forma ágil los bloqueantes de compilación y parseo de fechas en el frontend.
+| Historia de Usuario | Responsable | PHU | Estado |
+|---|---|:---:|:---:|
+| HU008 – Agendamiento de cita médica | Wilson Colmenares | 8 | ✅ Terminada |
+| HU010 – Consulta de mis citas | Jenny Pescador | 5 | ✅ Terminada |
+| HU012 – Reprogramación de cita | Liseth Osorio | 8 | ✅ Terminada |
+| **Total** | | **21** | **21 / 21** |
 
-* **¿Qué no hicimos tan bien?**
-  * No previmos la complejidad del despliegue en la nube (Render/Cloud), lo que impidió cerrar al 100% el enlace remoto en este sprint.
-  * Retrasamos el cierre de las pruebas de ejecución de la **HU012**, impidiendo que sus 7 PHU contaran como terminados dentro de las métricas.
+| Indicador | Valor |
+|---|---|
+| PHU comprometidos | 21 |
+| PHU completados | 21 |
+| Velocidad del Sprint | 21 PHU |
+| Cumplimiento | 100 % |
+| Velocidad Sprint 1 → Sprint 2 | 11 PHU → 21 PHU (+91 %) |
 
-* **¿Qué debemos mantener?**
-  * La colaboración estrecha para diagnosticar y corregir errores de código/compilación de inmediato.
-  * El compromiso de mantener la calidad visual y de arquitectura en cada módulo desarrollado.
+> 📝 **Nota:** En el corte de la retrospectiva (28/10) había 13 PHU terminados (HU008 + HU010). HU012 seguía pendiente de pruebas y del despliegue en la nube. Después se cerraron las acciones de mejora y HU012 quedó terminada. Con eso se llegó a los 21 PHU comprometidos.
 
-* **¿Qué debemos evitar?**
-  * Posponer la infraestructura en la nube y el despliegue para los últimos días del sprint.
-  * Iniciar la fase de pruebas integradas de funcionalidades críticas cuando el tiempo de entrega es muy ajustado.
+---
 
-> **Cierre:** *"La retrospectiva es un espacio seguro para inspeccionar y adaptar. El enfoque siempre está en mejorar el sistema y el proceso, no en buscar culpables."*
+## ✅ ¿Qué salió bien?
+
+- Interfaz unificada en Flutter: degradado azul, modales de detalle, fechas en formato `DD/MM/AAAA - HH:MM AM/PM` y selector de usuario.
+- HU008 y HU010 quedaron funcionales desde el primer corte.
+- HU012 terminada: el endpoint `PUT /api/citas/{id}` está validado, libera el horario anterior y aplica la regla de 24 horas.
+- Despliegue en la nube terminado: PostgreSQL y el backend Quarkus quedaron en Render, conectados desde GitHub.
+- APK de release generado y probado en un celular Android físico, consumiendo la API pública.
+- Repositorio sincronizado y buena colaboración del equipo: los errores se corrigieron rápido y nos ayudamos entre todos.
+- Aplicamos las lecciones del Sprint 1: guía de versiones, manejo de CORS y criterios de aceptación claros.
+
+## ❌ ¿Qué salió mal?
+
+- No previmos a tiempo el despliegue en la nube, así que la configuración de Render tomó más de lo planeado.
+- Las pruebas de HU012 se dejaron para el final, igual que en el Sprint 1, y retrasaron el cierre de la historia.
+- Hubo diferencias de esquema entre la base local (pgAdmin) y la base en la nube que tocó sincronizar a mano.
+- Tuvimos errores de compilación de widgets y de parseo de fechas en Flutter.
+
+## 🚧 Impedimentos encontrados y cómo se resolvieron
+
+| Impedimento | Solución aplicada | Estado |
+|---|---|:---:|
+| Despliegue de PostgreSQL y Quarkus en Render más lento de lo esperado | Se configuró el despliegue desde GitHub y la API pública se conectó a la base en la nube | ✅ Resuelto |
+| HU012: liberar horarios y validar la regla de 24 h | Se implementaron las validaciones en el backend y se probaron de punta a punta | ✅ Resuelto |
+| Errores de parseo de fechas y de compilación en Flutter | Se estandarizó el formato de fechas y se corrigieron los widgets | ✅ Resuelto |
+| El APK no llegaba al backend local | Se configuró la URL de la nube en Flutter y se generó el APK de release | ✅ Resuelto |
+| Esquema distinto entre la base local y la base en la nube | Se unificó el script de base de datos | ✅ Resuelto |
+
+## ⚠️ Riesgos identificados (estado final)
+
+| Riesgo | Estado final |
+|---|---|
+| El APK sin conexión al backend mientras Render no estuviera listo | ✅ Mitigado: la app funciona contra la nube |
+| PHU de HU012 sin contabilizar por pruebas tardías | ✅ Mitigado: la historia quedó terminada y contabilizada |
+| Diferencias de esquema entre la base local y la de la nube | ✅ Mitigado: el script quedó unificado |
+
+## 💡 Ideas de mejora (lecciones aprendidas)
+
+- Configurar la infraestructura en la nube desde el **día 1** del sprint.
+- Hacer pruebas E2E a medida que se terminan los endpoints, no al final.
+- Generar APKs de prueba a mitad del sprint para detectar antes los problemas de integración.
+- Mantener un solo script de base de datos versionado en el repositorio.
+
+---
+
+## 📌 Seguimiento de acciones de mejora
+
+| # | Acción | Responsable(s) | Estado |
+|:---:|---|---|:---:|
+| 1 | Terminar el despliegue de PostgreSQL y Quarkus en Render desde GitHub, con la API pública conectada a la base en la nube | Jenny Pescador | ✅ Cumplida |
+| 2 | Terminar las pruebas de HU012 y validar `PUT /api/citas/{id}` | Liseth Osorio | ✅ Cumplida |
+| 3 | Configurar la URL de la nube en Flutter, generar el APK de release y probarlo en un Android físico | Wilson Colmenares, Jenny Pescador | ✅ Cumplida |
+
+---
+
+## 🏁 Conclusión del proyecto
+
+El equipo terminó **MediAgenda** con los dos sprints completos:
+
+| Sprint | PHU comprometidos | PHU completados | Cumplimiento |
+|---|:---:|:---:|:---:|
+| Sprint 1 – Registro, login y especialidades | 11 | 11 | 100 % |
+| Sprint 2 – Agendar, consultar y reprogramar citas + nube | 21 | 21 | 100 % |
+| **Total del proyecto** | **32** | **32** | **100 %** |
+
+La aplicación quedó desplegada en la nube (Quarkus + PostgreSQL en Render) y funciona en un dispositivo Android. Con ella el paciente puede registrarse, iniciar sesión, consultar especialidades, agendar citas, ver su historial y reprogramar citas. La velocidad del equipo casi se duplicó entre sprints. Las lecciones aprendidas, sobre todo anticipar la infraestructura y probar de forma continua, quedan para proyectos futuros.
