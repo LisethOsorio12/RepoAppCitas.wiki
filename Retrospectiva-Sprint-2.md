@@ -1,6 +1,6 @@
 # 🔄 Retrospectiva Scrum: Sprint 2
 
-**Fecha:** 28 de Octubre, 2026  
+**Fecha:** 25 de noviembre, 2026  
 **Facilitador:**  
 **Equipo:** Equipo de Desarrollo Citas Médicas (Jenny Pescador, Wilson Colmenares, Liseth Osorio)  
 **Proyecto:** App de agendamiento de citas médicas  
