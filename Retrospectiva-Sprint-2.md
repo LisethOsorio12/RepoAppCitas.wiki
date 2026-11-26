@@ -107,4 +107,4 @@ El equipo terminó **MediAgenda** con los dos sprints completos:
 | Sprint 2 – Agendar, consultar y reprogramar citas + nube | 21 | 21 | 100 % |
 | **Total del proyecto** | **32** | **32** | **100 %** |
 
-La aplicación quedó desplegada en la nube (Quarkus + PostgreSQL en Render) y funciona en un dispositivo Android. Con ella el paciente puede registrarse, iniciar sesión, consultar especialidades, agendar citas, ver su historial y reprogramar citas. La velocidad del equipo casi se duplicó entre sprints. Las lecciones aprendidas, sobre todo anticipar la infraestructura y probar de forma continua, quedan para proyectos futuros.
+La aplicación quedó desplegada en la nube (Quarkus + PostgreSQL en Cloud ) y funciona en un dispositivo Android y iOS. Con ella el paciente puede registrarse, iniciar sesión, consultar especialidades, agendar citas, ver su historial y reprogramar citas. La velocidad del equipo casi se duplicó entre sprints. Las lecciones aprendidas, sobre todo anticipar la infraestructura y probar de forma continua, quedan para proyectos futuros.
