@@ -8,6 +8,6 @@ HU008- Wilson Colmenares
  
 https://drive.google.com/file/d/1sJfxTIjuXyDKKEmUkgJjfjtctuT7HRz3/view?usp=sharing
 
-HU012- Wilson Colmenares
+HU012- Liseth Osorio
 
 https://drive.google.com/file/d/1KOnf3fmYtqvDykFOid6MV_3r7wbu_Lft/view?usp=sharing
