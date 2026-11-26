@@ -49,8 +49,7 @@
 | Cumplimiento | 100 % |
 | Velocidad Sprint 1 → Sprint 2 | 11 PHU → 21 PHU (+91 %) |
 
-> 📝 **Nota:** En el corte de la retrospectiva (28/10) había 13 PHU terminados (HU008 + HU010). HU012 seguía pendiente de pruebas y del despliegue en la nube. Después se cerraron las acciones de mejora y HU012 quedó terminada. Con eso se llegó a los 21 PHU comprometidos.
-
+> 📝 **Nota de seguimiento:** Al corte de la retrospectiva (28/10/2026) había 13 PHU terminados (HU008 + HU010). HU012 estaba pendiente de pruebas y el despliegue en la nube seguía en progreso. Después de la retrospectiva se ejecutaron las acciones de mejora, HU012 quedó terminada y la aplicación quedó desplegada en la nube, completando los 21 PHU comprometidos.
 ---
 
 ## ✅ ¿Qué salió bien?
