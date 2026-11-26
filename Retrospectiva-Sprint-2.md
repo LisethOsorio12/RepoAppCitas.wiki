@@ -1,13 +1,4 @@
-# 🔄 Retrospectiva Scrum: Sprint 2
-
-**Fecha:** 25 de noviembre, 2026  
-**Facilitador:**  
-**Equipo:** Equipo de Desarrollo Citas Médicas (Jenny Pescador, Wilson Colmenares, Liseth Osorio)  
-**Proyecto:** App de agendamiento de citas médicas  
-
----
-
-# 🔁 Retrospectiva Sprint 2 – MediAgenda
+# 🔁 Retrospectiva Scrum: Sprint 2
 
 | Campo | Detalle |
 |---|---|
@@ -15,7 +6,7 @@
 | **Sprint** | Sprint 2 |
 | **Fecha de retrospectiva** | 28 de octubre de 2026 |
 | **Fecha de actualización (cierre)** | 25 de noviembre de 2026 |
-| **Facilitador** | Jenny Teresa Pescador Bañol |
+| **Facilitador** 
 | **Participantes** | Wilson Steven Colmenares Franco, Liseth Katherine Osorio Parra, Jenny Teresa Pescador Bañol |
 | **Estado del Sprint** | ✅ **Finalizado – 100 % de lo comprometido entregado** |
 
